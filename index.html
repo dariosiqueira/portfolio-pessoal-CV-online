@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MEU PORTFÓLIO</title>
+
+  <link rel="stylesheet" href="Css/style.css" />
+
+</head>
+<body>
+  <!-- Link de pular para o conteúdo, útil para leitores de tela e teclado -->
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- ======= BARRA SUPERIOR =======
+       Topbar contendo imagem de perfil, nome e menu de navegação principal.
+  -->
+  <header class="topbar">
+
+    <div class="container nav" role="navigation" aria-label="Navegação principal">
+     
+      <!-- Imagem Perfil e Nome -->
+      <div class="brand">
+        <a href="#conteudo"> <img src="Img/icones/logo.png" alt="Logomarca" /></a> 
+      </div>
+
+      <!-- TÍTULO SUPERIOR -->
+      <div class="title"> Dario C. S. Sobrinho</div>
+      
+      <!-- MENU À ESQUERDA -->
+      <div class="menu-container">
+        <button id="menu-toggle" aria-label="Menu">☰<span style="font-size:1.2em;vertical-align:middle;">▼</span></button>
+        <nav class="menu" id="menu" aria-hidden="true">
+          <ul>
+            <li><a class="nav-btn" href=index.html>Início</a></li>
+            <li><a class="nav-btn" href="#sobre">Quem Sou</a></li>
+            <li><a class="nav-btn" href="#formacao">Formação</a></li>
+            <li><a class="nav-btn" href="#portfolio">Portfólio</a></li>
+            <li><a class="nav-btn" href="#contato">Contato</a></li>
+          </ul>
+        </nav>    
+      </div>
+
+     
+
+    </div>
+
+  </header>
+  <br>
+  <!-- ======= CONTEÚDO ======= -->
+  <main id="conteudo" class="container">
+
+    <!-- <div class="title2">
+      <a href="#conteudo"> MEU PORTFÓLIO</a>
+    </div> -->    
+    
+    <!-- Banner principal (imagem via CSS) --> 
+    <div id="banner-principal"></div>
+    
+    
+    <!-- Seção: Sobre mim -->
+    <section id="sobre" aria-labelledby="titulo-sobre">
+      
+      <BR>
+      <h2 id="titulo-sobre">QUEM SOU</h2>
+
+      <p>Empresário, jornalista e advogado, pós-graduado em Gestão Pública e Controle. CEO da produtora de mídia digital <strong>@recifepodcast</strong>. Possui uma trajetória marcada pela capacidade de unir comunicação, estratégia, inovação e tecnologia, sempre com foco em gerar resultados concretos.<br> Com experiência em programação desde 1999, quando deu os primeiros passos no curso de programação do ITEC, atualmente busca ampliar seus conhecimentos ao cursar Bacharelado em Engenharia de Software pela Uninter, de forma a integrar conhecimentos jurídicos, jornalísticos e tecnológicos de forma multidisciplinar e visionária.<br>Acredita que a força de vontade aliada à estratégia e inovação é capaz de construir bases sólidas para uma carreira de credibilidade, versátil e empreendedora.</p>
+      <br>
+      <p>Hobbies: trilhas, fotografia de rua, tocar violão e experimentar novas receitas.</p>
+      <br>
+      <ul class="tags" aria-label="Interesses e tópicos">
+        <li class="tag"><a href=index.html>Início</a></li>
+        <li class="tag"><a href="#contato">Contato</a></li>
+        <li class="tag"><a href="#portfolio">Portfólio</a></li>
+        <li class="tag"><a href="#formacao">Formação</a></li>
+      </ul>
+      <br>
+    </section>
+
+    
+    <!-- Seção: Formação -->
+    <section id="formacao" aria-labelledby="titulo-formacao">
+      <br>
+      <h2 id="titulo-formacao">FORMAÇÃO</h2>
+
+      <table id="tab_formacao" class="formacao-table" aria-label="Formação acadêmica">
+        <thead>
+          <tr>
+        <th>Ano</th>
+        <th>Instituição</th>
+        <th>Curso</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+        <td>2007</td>
+        <td>UNIVERSO</td>
+        <td>Bacharelado em Direito Pela Universidade Salgado de Oliveira, Brasil. Título: Eficácia das decisões do conselho nacional de justiça.</td>
+          </tr>
+          <tr>
+        <td>2014</td>
+        <td>ECPBG</td>
+        <td>Especialização em Gestão Pública e Controle. (Carga Horária: 384h). Escola de Contas Públicas Professor Barreto Guimarães, ECPBG, Brasil. Título: o Sistema Legal do Controle Interno Municipal no Estado de Pernambuco.</td>
+          </tr>
+          <tr>
+        <td>2025</td>
+        <td>UNINTER</td>
+        <td>GRADUANDO em BACHARELADO EM ENGENHARIA DE SOFTWARE - EAD. Centro Universitário Internacional, Brasil</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p><strong>Formação complementar:</strong> 
+        <br> Curso de Programação - ITEC - 1999.  Inglês - Nomen Globo Provo-UT-EUA - 2003.
+      </p>
+      <br>
+    </section>
+
+
+    <!-- Seção: Portfólio -->
+    <section id="portfolio" aria-labelledby="titulo-portfolio">
+      <br>
+      <h2 id="titulo-portfolio">PROJETOS</h2>
+      <br>
+      <div class="grid" role="list">
+        <!-- Card 1 -->
+        <article class="card" role="listitem">
+          <img src="Img/img/1.png" alt="Compliance" />
+          <div class="card-body">
+            <h3 class="card-title">Compliance Digital</h3>
+            <p class="card-text">Auxilio às normas de governança, controle interno e compliance, com dashboards interativos e relatórios automatizados</p>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="card" role="listitem">
+          <img src="Img/img/2.png" alt="@recifepodcast" />
+          <div class="card-body">
+            <h3 class="card-title">Produção Audiovisual</h3>
+            <p class="card-text">Edição  e criação de conteúdos para plataformas de streaming</p>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="card" role="listitem">
+          <img src="Img/img/3.png" alt="Soluções em IA" />
+          <div class="card-body">
+            <h3 class="card-title">Inteligência de Dados</h3>
+            <p class="card-text">Soluções baseadas em inteligência artificial para escritórios de advocacia</p>
+          </div>
+        </article>
+      </div>
+      <br>
+    </section>
+
+
+    <!-- Seção: Contato  -->
+    <section id="contato" aria-labelledby="titulo-contato">
+      <br>
+      <h2 id="titulo-contato">CONTATO</h2>
+
+      <form id="form-contato" aria-describedby="aviso-form">
+        <div class="field">
+          <label for="nome">Nome *</label>
+          <input id="nome" name="nome" type="text" placeholder="Seu nome completo" required />
+        </div>
+
+        <div class="field">
+          <label for="email">Email *</label>
+          <input id="email" name="email" type="email" placeholder="seunome@exemplo.com" required />
+        </div>
+
+        <div class="field">
+          <label for="mensagem">Mensagem *</label>
+          <textarea id="mensagem" name="mensagem" placeholder="Escreva sua mensagem..." required></textarea>
+        </div>
+
+        <!-- implementa uma técnica chamada "honeypot" para proteção contra spam em formulários -->
+        <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="display:none">
+
+        <!-- Configurações do FormSubmit -->
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_subject" value="Novo contato pelo site">
+        <input type="hidden" name="_template" value="table">
+        <button class="btn-primary" type="submit" title="Enviar mensagem">
+          Enviar
+        </button>
+
+        <!-- exibi mensagens de retorno ao usuário após o envio do formulário -->
+        <p id="mensagem-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+
+  <!-- ======= RODAPÉ ======= -->
+  <footer>
+    <p>© <span id="ano"></span> •  Portfólio pessoal (CV online)
+    </p>
+    <p>
+    Atividade Prática da Disciplina de Aplicação Web e Móveis (764589)
+    </p>
+    <p>
+      BACHARELADO EM ENGENHARIA DE SOFTWARE - UNINTER
+    </p>
+  </footer>
+
+  <!-- Pequeno script só para atualizar o ano no rodapé -->
+  <script>
+    document.getElementById('ano').textContent = new Date().getFullYear();
+  </script>
+
+  <!-- 
+    Js/menu.js: Gerencia o menu de navegação responsivo (abrir/fechar).
+    Js/bannerPrincipal.js: Controla o banner principal (imagem/destaque).
+    Js/FormSubmit.js: Processa o envio do formulário de contato.
+  -->
+  <script src="Js/menu.js"></script>
+  <script src="Js/bannerPrincipal.js"></script>
+  <script src="Js/FormSubmit.js"></script>
+
+</body>
+</html>
